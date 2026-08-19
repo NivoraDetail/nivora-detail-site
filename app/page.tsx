@@ -13,7 +13,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return { title, description, openGraph: { title, description, images: [image] }, twitter: { card: "summary_large_image", title, description, images: [image] } };
 }
 
-const changes = ["Perfis com nome e foto", "Autenticação e permissões reforçadas", "Banco de dados compartilhado", "Gestão de atendimentos", "Financeiro", "Clientes e veículos", "Agenda operacional", "Contas a pagar e receber", "Atualizações automáticas"];
+const changes = ["Nova interface de acesso", "Opção Lembrar de mim", "Status online e offline dos sócios", "Alteração segura de senha", "Confirmação para mudança de e-mail", "Encerramento de sessões em todos os dispositivos", "Perfis com nome e foto", "Autenticação e permissões reforçadas", "Atualizações automáticas"];
 
 export default async function Home() {
   const release = await getReleaseInfo();
@@ -28,7 +28,7 @@ export default async function Home() {
 
     <section className="section update-section"><div className="shell update-grid"><div className="update-icon"><RefreshCw size={36} /></div><div><span className="section-label">SEMPRE ATUALIZADO</span><h2>Atualizações automáticas</h2><p>Após a instalação inicial, novas versões da Nivora Detail podem ser baixadas e instaladas automaticamente pelo próprio aplicativo.</p><p>Algumas atualizações críticas podem ser obrigatórias para garantir compatibilidade, segurança e integridade dos dados.</p></div><ShieldCheck className="shield" size={88} /></div></section>
 
-    <section className="section shell" id="novidades"><div className="section-heading"><div><span className="section-label">CHANGELOG</span><h2>Novidades</h2></div><a href="https://github.com/NivoraDetail/nivora-detail-releases/releases" target="_blank" rel="noreferrer">Todas as releases <ExternalLink size={14} /></a></div><article className="changelog"><div className="changelog-meta"><span>VERSÃO {release.version}</span><time><CalendarDays size={14} /> {release.releaseDate}</time></div><div><h3>Segurança e operação aprimoradas</h3><p>Mais controle de acesso, personalização dos perfis e melhorias na rotina financeira.</p><ul>{changes.map((change) => <li key={change}><Check size={15} /> {change}</li>)}</ul></div></article></section>
+    <section className="section shell" id="novidades"><div className="section-heading"><div><span className="section-label">CHANGELOG</span><h2>Novidades</h2></div><a href="https://github.com/NivoraDetail/nivora-detail-releases/releases" target="_blank" rel="noreferrer">Todas as releases <ExternalLink size={14} /></a></div><article className="changelog"><div className="changelog-meta"><span>VERSÃO {release.version}</span><time><CalendarDays size={14} /> {release.releaseDate}</time></div><div><h3>Conta segura e presença em tempo real</h3><p>Uma experiência de acesso renovada, com mais controle da conta e visibilidade da equipe.</p><ul>{changes.map((change) => <li key={change}><Check size={15} /> {change}</li>)}</ul></div></article></section>
 
     <section className="section requirements-section" id="requisitos"><div className="shell requirements-grid"><div><span className="section-label">COMPATIBILIDADE</span><h2>Requisitos do sistema</h2><p>Os requisitos essenciais para instalar e usar a plataforma com segurança.</p></div><div className="requirements">{siteConfig.requirements.map((requirement, index) => { const Icon = [Laptop, HardDrive, Wifi, HardDrive][index]; return <div key={requirement}><Icon size={20} /><span>{requirement}</span></div>; })}</div></div></section>
 

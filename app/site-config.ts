@@ -1,6 +1,6 @@
 export const siteConfig = {
-  currentVersion: "1.0.4",
-  downloadUrl: "https://github.com/NivoraDetail/nivora-detail-releases/releases/download/v1.0.4/Nivora-Detail-Setup-1.0.4.exe",
+  currentVersion: "1.1.0",
+  downloadUrl: "https://github.com/NivoraDetail/nivora-detail-releases/releases/download/v1.1.0/Nivora-Detail-Setup-1.1.0.exe",
   releaseDate: "19 de agosto de 2026",
   installerSize: "aprox. 100 MB",
   releaseApi: "https://api.github.com/repos/NivoraDetail/nivora-detail-releases/releases/latest",
