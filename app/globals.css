@@ -193,6 +193,50 @@ body {
   position: relative;
   z-index: 1;
 }
+.android-announcement {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: #0d0d0d;
+}
+.android-announcement-inner {
+  min-height: 170px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 26px;
+}
+.android-icon {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #363636;
+  background: #151515;
+  color: var(--off);
+}
+.android-announcement h2 {
+  margin: 8px 0 6px;
+  font-size: 25px;
+  letter-spacing: -0.035em;
+}
+.android-announcement p {
+  margin: 0;
+  color: #8b8b8b;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.android-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 13px;
+  border: 1px solid #343434;
+  border-radius: 999px;
+  color: #aaa;
+  font-size: 9px;
+  letter-spacing: 0.11em;
+  white-space: nowrap;
+}
 .section {
   padding-block: 112px;
   border-top: 1px solid var(--border);
@@ -518,6 +562,14 @@ footer {
   }
   .hero h1 {
     font-size: 48px;
+  }
+  .android-announcement-inner {
+    grid-template-columns: auto 1fr;
+    padding-block: 34px;
+  }
+  .android-status {
+    grid-column: 2;
+    justify-self: start;
   }
   .hero-actions {
     flex-direction: column;
