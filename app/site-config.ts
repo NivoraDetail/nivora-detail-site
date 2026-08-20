@@ -1,9 +1,6 @@
 export const siteConfig = {
-  currentVersion: "1.1.0",
-  downloadUrl: "https://github.com/NivoraDetail/nivora-detail-releases/releases/download/v1.1.0/Nivora-Detail-Setup-1.1.0.exe",
-  releaseDate: "19 de agosto de 2026",
-  installerSize: "aprox. 100 MB",
   releaseApi: "https://api.github.com/repos/NivoraDetail/nivora-detail-releases/releases/latest",
+  releasesUrl: "https://github.com/NivoraDetail/nivora-detail-releases/releases/latest",
   requirements: ["Windows 10 ou Windows 11", "Arquitetura x64", "Conexão com a internet", "Espaço em disco compatível com a instalação"],
 };
 
@@ -17,6 +14,7 @@ export async function getReleaseInfo() {
   try {
     const response = await fetch(siteConfig.releaseApi, {
       headers: { Accept: "application/vnd.github+json", "User-Agent": "Nivora-Detail-Distribution-Site" },
+      cache: "no-store",
     });
     if (!response.ok) throw new Error("Release indisponível");
     const release = (await response.json()) as GithubRelease;
@@ -29,6 +27,11 @@ export async function getReleaseInfo() {
       installerSize: `${Math.round(installer.size / 1024 / 1024)} MB`,
     };
   } catch {
-    return { version: siteConfig.currentVersion, downloadUrl: siteConfig.downloadUrl, releaseDate: siteConfig.releaseDate, installerSize: siteConfig.installerSize };
+    return {
+      version: "mais recente",
+      downloadUrl: siteConfig.releasesUrl,
+      releaseDate: "Consulte a release",
+      installerSize: "Calculado automaticamente",
+    };
   }
 }
