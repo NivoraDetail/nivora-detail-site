@@ -1,6 +1,11 @@
 export const siteConfig = {
   releaseApi: "https://api.github.com/repos/NivoraDetail/nivora-detail-releases/releases/latest",
   releasesUrl: "https://github.com/NivoraDetail/nivora-detail-releases/releases/latest",
+  fallbackRelease: {
+    version: "1.1.2",
+    releaseDate: "22 de agosto de 2026",
+    installerSize: "96 MB",
+  },
   requirements: ["Windows 10 ou Windows 11", "Arquitetura x64", "Conexão com a internet", "Espaço em disco compatível com a instalação"],
 };
 
@@ -28,10 +33,10 @@ export async function getReleaseInfo() {
     };
   } catch {
     return {
-      version: "mais recente",
+      version: siteConfig.fallbackRelease.version,
       downloadUrl: siteConfig.releasesUrl,
-      releaseDate: "Consulte a release",
-      installerSize: "Calculado automaticamente",
+      releaseDate: siteConfig.fallbackRelease.releaseDate,
+      installerSize: siteConfig.fallbackRelease.installerSize,
     };
   }
 }
