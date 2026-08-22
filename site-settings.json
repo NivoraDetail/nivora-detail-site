@@ -8,9 +8,11 @@
     "heroLabel": "SOFTWARE INTERNO · WINDOWS",
     "heroTitle": "Gestão feita para acompanhar o ritmo da operação.",
     "heroDescription": "Sistema interno de gestão desenvolvido para centralizar a operação da Nivora Detail.",
-    "androidLabel": "EM BREVE · EM CONSTRUÇÃO",
+    "androidLabel": "BETA INTERNO · ANDROID",
     "androidTitle": "Nivora Detail para Android",
-    "androidDescription": "Estamos desenvolvendo uma versão Android para uso interno. Ainda não há previsão de lançamento.",
+    "androidDescription": "A primeira versão Beta já está disponível para testes internos em aparelhos com Android 10 ou superior.",
+    "androidVersion": "1.0.0-beta.2",
+    "androidDownloadUrl": "https://github.com/NivoraDetail/nivora-detail-android-releases/releases/download/v1.0.0-beta.2/Nivora-Detail-Android-1.0.0-beta.2.apk",
     "updatesTitle": "Atualizações automáticas",
     "updatesDescription": "Após a instalação inicial, novas versões da Nivora Detail podem ser baixadas e instaladas automaticamente pelo próprio aplicativo.",
     "internalNotice": "O acesso ao sistema requer uma conta autorizada."

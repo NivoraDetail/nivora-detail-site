@@ -225,6 +225,12 @@ body {
   font-size: 14px;
   line-height: 1.55;
 }
+.android-announcement small {
+  display: block;
+  margin-top: 9px;
+  color: #666;
+  font-size: 11px;
+}
 .android-status {
   display: inline-flex;
   align-items: center;
@@ -236,6 +242,12 @@ body {
   font-size: 9px;
   letter-spacing: 0.11em;
   white-space: nowrap;
+  transition: border-color 160ms ease, color 160ms ease, background 160ms ease;
+}
+.android-status:hover {
+  border-color: #666;
+  color: var(--white);
+  background: #181818;
 }
 .section {
   padding-block: 112px;
