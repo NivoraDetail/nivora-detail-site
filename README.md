@@ -1,4 +1,12 @@
-# vinext-starter
+# Site oficial de distribuição — Nivora Detail
+
+O site apresenta a Nivora Detail e distribui o instalador Windows. Ele é independente do ERP e não acessa o Supabase operacional.
+
+Para manutenção sem editar código, execute `../Abrir Central de Manutencao.cmd`. As informações comuns ficam em `site-settings.json`.
+
+Consulte também `../MANUAL-NIVORA.md` e `../docs/SITE.md`.
+
+## Desenvolvimento
 
 A clean full-stack starter running on
 [vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and

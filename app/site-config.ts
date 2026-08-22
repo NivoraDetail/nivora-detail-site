@@ -1,12 +1,13 @@
+import settings from "../site-settings.json";
+
 export const siteConfig = {
   releaseApi: "https://api.github.com/repos/NivoraDetail/nivora-detail-releases/releases/latest",
   releasesUrl: "https://github.com/NivoraDetail/nivora-detail-releases/releases/latest",
-  fallbackRelease: {
-    version: "1.1.2",
-    releaseDate: "22 de agosto de 2026",
-    installerSize: "96 MB",
-  },
-  requirements: ["Windows 10 ou Windows 11", "Arquitetura x64", "Conexão com a internet", "Espaço em disco compatível com a instalação"],
+  fallbackRelease: settings.fallbackRelease,
+  content: settings.content,
+  theme: settings.theme,
+  changelog: settings.changelog,
+  requirements: settings.requirements,
 };
 
 type GithubRelease = {

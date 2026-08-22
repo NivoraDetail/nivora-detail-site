@@ -1,0 +1,48 @@
+{
+  "fallbackRelease": {
+    "version": "1.1.2",
+    "releaseDate": "22 de agosto de 2026",
+    "installerSize": "96 MB"
+  },
+  "content": {
+    "heroLabel": "SOFTWARE INTERNO · WINDOWS",
+    "heroTitle": "Gestão feita para acompanhar o ritmo da operação.",
+    "heroDescription": "Sistema interno de gestão desenvolvido para centralizar a operação da Nivora Detail.",
+    "androidLabel": "EM BREVE · EM CONSTRUÇÃO",
+    "androidTitle": "Nivora Detail para Android",
+    "androidDescription": "Estamos desenvolvendo uma versão Android para uso interno. Ainda não há previsão de lançamento.",
+    "updatesTitle": "Atualizações automáticas",
+    "updatesDescription": "Após a instalação inicial, novas versões da Nivora Detail podem ser baixadas e instaladas automaticamente pelo próprio aplicativo.",
+    "internalNotice": "O acesso ao sistema requer uma conta autorizada."
+  },
+  "theme": {
+    "background": "#080808",
+    "surface": "#101010",
+    "surfaceSecondary": "#171717",
+    "border": "#282828",
+    "mutedText": "#7C7C7C",
+    "primaryText": "#FFFFFF",
+    "button": "#F4F4F4"
+  },
+  "requirements": [
+    "Windows 10 ou Windows 11",
+    "Arquitetura x64",
+    "Conexão com a internet",
+    "Espaço em disco compatível com a instalação"
+  ],
+  "changelog": {
+    "title": "Conta segura e presença em tempo real",
+    "summary": "Uma experiência de acesso renovada, com mais controle da conta e visibilidade da equipe.",
+    "changes": [
+      "Nova interface de acesso",
+      "Opção Lembrar de mim",
+      "Status online e offline dos sócios",
+      "Alteração segura de senha",
+      "Confirmação para mudança de e-mail",
+      "Encerramento de sessões em todos os dispositivos",
+      "Perfis com nome e foto",
+      "Autenticação e permissões reforçadas",
+      "Atualizações automáticas"
+    ]
+  }
+}

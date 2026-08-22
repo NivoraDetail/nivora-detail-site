@@ -16,8 +16,13 @@ export const metadata: Metadata = {
   title: "Nivora Detail — Sistema de Gestão",
   description: "Site oficial de distribuição do sistema interno de gestão da Nivora Detail.",
   icons: {
-    icon: "/nivora.ico",
-    shortcut: "/nivora.ico",
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/favicon-32x32.png", type: "image/png", sizes: "32x32" },
+      { url: "/icon-192.png", type: "image/png", sizes: "192x192" },
+    ],
+    shortcut: "/favicon.ico",
+    apple: "/apple-touch-icon.png",
   },
 };
 
