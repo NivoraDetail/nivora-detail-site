@@ -11,8 +11,8 @@
     "androidLabel": "BETA INTERNO · ANDROID",
     "androidTitle": "Nivora Detail para Android",
     "androidDescription": "A primeira versão Beta já está disponível para testes internos em aparelhos com Android 10 ou superior.",
-    "androidVersion": "1.0.0-beta.5",
-    "androidDownloadUrl": "/downloads/Nivora-Detail-Android-Beta.apk",
+    "androidVersion": "1.0.0-beta.6",
+    "androidDownloadUrl": "/downloads/Nivora-Detail-Android-1.0.0-beta.6.apk",
     "updatesTitle": "Atualizações automáticas",
     "updatesDescription": "Após a instalação inicial, novas versões da Nivora Detail podem ser baixadas e instaladas automaticamente pelo próprio aplicativo.",
     "internalNotice": "O acesso ao sistema requer uma conta autorizada."
@@ -34,7 +34,7 @@
   ],
   "changelog": {
     "title": "Documentos e atendimentos no Android",
-    "summary": "A beta Android agora exibe todos os atendimentos compartilhados e permite gerar documentos diretamente pelo celular.",
+    "summary": "A beta Android agora exibe todos os atendimentos compartilhados, permite gerar documentos pelo celular e possui download versionado sem cache antigo.",
     "changes": [
       "Todos os atendimentos do Windows visíveis no Android",
       "Comprovantes de atendimento em PDF",
