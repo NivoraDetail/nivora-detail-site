@@ -1,5 +1,5 @@
 const APK_URL =
-  "https://github.com/NivoraDetail/nivora-detail-android-releases/releases/download/v1.0.0-beta.4/Nivora-Detail-Android-1.0.0-beta.4.apk";
+  "https://github.com/NivoraDetail/nivora-detail-android-releases/releases/download/v1.0.0-beta.5/Nivora-Detail-Android-1.0.0-beta.5.apk";
 
 export async function GET() {
   const upstream = await fetch(APK_URL, { redirect: "follow" });
