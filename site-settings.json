@@ -1,7 +1,7 @@
 {
   "fallbackRelease": {
-    "version": "1.1.2",
-    "releaseDate": "22 de agosto de 2026",
+    "version": "1.1.4",
+    "releaseDate": "23 de agosto de 2026",
     "installerSize": "96 MB"
   },
   "content": {
@@ -11,7 +11,7 @@
     "androidLabel": "BETA INTERNO · ANDROID",
     "androidTitle": "Nivora Detail para Android",
     "androidDescription": "A primeira versão Beta já está disponível para testes internos em aparelhos com Android 10 ou superior.",
-    "androidVersion": "1.0.0-beta.2",
+    "androidVersion": "1.0.0-beta.3",
     "androidDownloadUrl": "/downloads/Nivora-Detail-Android-Beta.apk",
     "updatesTitle": "Atualizações automáticas",
     "updatesDescription": "Após a instalação inicial, novas versões da Nivora Detail podem ser baixadas e instaladas automaticamente pelo próprio aplicativo.",
@@ -33,18 +33,14 @@
     "Espaço em disco compatível com a instalação"
   ],
   "changelog": {
-    "title": "Conta segura e presença em tempo real",
-    "summary": "Uma experiência de acesso renovada, com mais controle da conta e visibilidade da equipe.",
+    "title": "Dados sincronizados em todas as plataformas",
+    "summary": "Desktop e Android agora acompanham alterações compartilhadas automaticamente, com uma Visão Geral mobile mais completa.",
     "changes": [
-      "Nova interface de acesso",
-      "Opção Lembrar de mim",
-      "Status online e offline dos sócios",
-      "Alteração segura de senha",
-      "Confirmação para mudança de e-mail",
-      "Encerramento de sessões em todos os dispositivos",
-      "Perfis com nome e foto",
-      "Autenticação e permissões reforçadas",
-      "Atualizações automáticas"
+      "Sincronização em tempo real entre PC e celular",
+      "Atualização automática ao retornar ao aplicativo",
+      "Fallback periódico para conexões interrompidas",
+      "Proteção contra consultas duplicadas",
+      "Visão Geral Android com indicadores e gráficos completos"
     ]
   }
 }
