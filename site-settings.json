@@ -1,7 +1,7 @@
 {
   "fallbackRelease": {
-    "version": "1.1.6",
-    "releaseDate": "23 de agosto de 2026",
+    "version": "1.1.7",
+    "releaseDate": "24 de agosto de 2026",
     "installerSize": "96 MB"
   },
   "content": {
@@ -11,8 +11,8 @@
     "androidLabel": "BETA INTERNO · ANDROID",
     "androidTitle": "Nivora Detail para Android",
     "androidDescription": "A primeira versão Beta já está disponível para testes internos em aparelhos com Android 10 ou superior.",
-    "androidVersion": "1.0.0-beta.6",
-    "androidDownloadUrl": "/downloads/Nivora-Detail-Android-1.0.0-beta.6.apk",
+    "androidVersion": "1.0.0-beta.7",
+    "androidDownloadUrl": "/downloads/Nivora-Detail-Android-1.0.0-beta.7.apk",
     "updatesTitle": "Atualizações automáticas",
     "updatesDescription": "Após a instalação inicial, novas versões da Nivora Detail podem ser baixadas e instaladas automaticamente pelo próprio aplicativo.",
     "internalNotice": "O acesso ao sistema requer uma conta autorizada."
@@ -33,15 +33,15 @@
     "Espaço em disco compatível com a instalação"
   ],
   "changelog": {
-    "title": "Documentos e atendimentos no Android",
-    "summary": "A beta Android agora exibe todos os atendimentos compartilhados, permite gerar documentos pelo celular e possui download versionado sem cache antigo.",
+    "title": "Controle de decisões",
+    "summary": "Líderes agora podem excluir decisões com segurança e os comprovantes deixam de expor identificadores internos.",
     "changes": [
-      "Todos os atendimentos do Windows visíveis no Android",
-      "Comprovantes de atendimento em PDF",
-      "Relatórios financeiros em PDF e planilha",
-      "Alertas de atendimentos próximos no Android",
-      "Avisos de estoque, contas e decisões pendentes",
-      "Sincronização em tempo real entre PC e celular"
+      "Exclusão de decisões pelo Líder",
+      "Confirmação antes da exclusão",
+      "Remoção segura dos votos vinculados",
+      "Registro da ação no histórico",
+      "Sincronização em tempo real no Windows e Android",
+      "Comprovantes sem numeração sequencial pública"
     ]
   }
 }
