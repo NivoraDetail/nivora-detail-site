@@ -12,7 +12,7 @@
     "androidTitle": "Nivora Detail para Android",
     "androidDescription": "A primeira versão Beta já está disponível para testes internos em aparelhos com Android 10 ou superior.",
     "androidVersion": "1.0.0-beta.7",
-    "androidDownloadUrl": "https://github.com/NivoraDetail/nivora-detail-android/releases/download/v1.0.0-beta.7/Nivora-Detail-Android-1.0.0-beta.7.apk",
+    "androidDownloadUrl": "https://nivora-detail-downloads.nivoradetail.workers.dev/Nivora-Detail-Android-1.0.0-beta.7.apk",
     "updatesTitle": "Atualizações automáticas",
     "updatesDescription": "Após a instalação inicial, novas versões da Nivora Detail podem ser baixadas e instaladas automaticamente pelo próprio aplicativo.",
     "internalNotice": "O acesso ao sistema requer uma conta autorizada."
