@@ -1,5 +1,5 @@
 const APK_URL =
-  "https://github.com/NivoraDetail/nivora-detail-android-releases/releases/download/v1.0.0-beta.5/Nivora-Detail-Android-1.0.0-beta.5.apk";
+  "https://github.com/NivoraDetail/nivora-detail-android/releases/download/v1.0.0/Nivora-Detail-Android-1.0.0.apk";
 
 export async function GET() {
   const upstream = await fetch(APK_URL, { redirect: "follow" });
@@ -10,7 +10,7 @@ export async function GET() {
 
   const headers = new Headers();
   headers.set("Content-Type", "application/vnd.android.package-archive");
-  headers.set("Content-Disposition", 'attachment; filename="Nivora-Detail-Android-Beta.apk"');
+  headers.set("Content-Disposition", 'attachment; filename="Nivora-Detail-Android-1.0.0.apk"');
   headers.set("Cache-Control", "public, max-age=3600");
 
   const contentLength = upstream.headers.get("Content-Length");

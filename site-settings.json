@@ -8,11 +8,12 @@
     "heroLabel": "SOFTWARE INTERNO · WINDOWS",
     "heroTitle": "Gestão feita para acompanhar o ritmo da operação.",
     "heroDescription": "Sistema interno de gestão desenvolvido para centralizar a operação da Nivora Detail.",
-    "androidLabel": "BETA INTERNO · ANDROID",
+    "androidLabel": "VERSÃO ESTÁVEL · ANDROID",
     "androidTitle": "Nivora Detail para Android",
-    "androidDescription": "A primeira versão Beta já está disponível para testes internos em aparelhos com Android 10 ou superior.",
-    "androidVersion": "1.0.0-beta.7",
-    "androidDownloadUrl": "https://nivora-detail-downloads.nivoradetail.workers.dev/Nivora-Detail-Android-1.0.0-beta.7.apk",
+    "androidDescription": "A versão estável já está disponível para uso interno em aparelhos com Android 10 ou superior.",
+    "androidVersion": "1.0.0",
+    "androidReleaseDate": "13 de setembro de 2026",
+    "androidDownloadUrl": "https://github.com/NivoraDetail/nivora-detail-android/releases/download/v1.0.0/Nivora-Detail-Android-1.0.0.apk",
     "updatesTitle": "Atualizações automáticas",
     "updatesDescription": "Após a instalação inicial, novas versões da Nivora Detail podem ser baixadas e instaladas automaticamente pelo próprio aplicativo.",
     "internalNotice": "O acesso ao sistema requer uma conta autorizada."
@@ -33,13 +34,13 @@
     "Espaço em disco compatível com a instalação"
   ],
   "changelog": {
-    "title": "Controle de decisões",
-    "summary": "Líderes agora podem excluir decisões com segurança e os comprovantes deixam de expor identificadores internos.",
+    "title": "Nivora Detail Mobile 1.0.0",
+    "summary": "Primeira versão estável do aplicativo Android, promovida após a validação da série Beta.",
     "changes": [
-      "Exclusão de decisões pelo Líder",
-      "Confirmação antes da exclusão",
-      "Remoção segura dos votos vinculados",
-      "Registro da ação no histórico",
+      "Aplicativo Android promovido para versão estável",
+      "Compatibilidade com Android 10 ou superior",
+      "Agenda, clientes, atendimentos e financeiro no celular",
+      "Sessão protegida e acesso restrito a contas autorizadas",
       "Sincronização em tempo real no Windows e Android",
       "Comprovantes sem numeração sequencial pública"
     ]
